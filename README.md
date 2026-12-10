@@ -1,17 +1,17 @@
-# proyecto_papeleria
+# Proyecto Papelería
 
-A new Flutter project.
+Repositorio para el proyecto de software Papelería.
 
-## Getting Started
+## Descripción
 
-This project is a starting point for a Flutter application.
+Proyecto de desarrollo de software para la gestión de una papelería, desarrollado con Flutter.
 
-A few resources to get you started if this is your first Flutter project:
+## Tecnologías utilizadas
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+- Flutter
+- Dart
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Recursos de Flutter
+
+- [Documentación oficial de Flutter](https://docs.flutter.dev/)
+- [Aprende Flutter](https://docs.flutter.dev/get-started/learn-flutter)
