@@ -1,9 +1,12 @@
+// Importa los componentes de Flutter necesarios para construir la interfaz gráfica.
 import 'package:flutter/material.dart';
 
+// Función principal que inicia la aplicación de Papelería.
 void main() {
   runApp(const PapeleriaApp());
 }
 
+// Componente principal que configura el tema y la pantalla inicial de la aplicación.
 class PapeleriaApp extends StatelessWidget {
   const PapeleriaApp({super.key});
 
@@ -18,6 +21,7 @@ class PapeleriaApp extends StatelessWidget {
   }
 }
 
+// Pantalla de bienvenida que presenta la papelería y permite ingresar al menú principal.
 class InicioPage extends StatelessWidget {
   const InicioPage({super.key});
 
@@ -69,6 +73,7 @@ class InicioPage extends StatelessWidget {
   }
 }
 
+// Menú principal que permite acceder a los módulos de productos, inventario, ventas y clientes.
 class MenuPage extends StatelessWidget {
   const MenuPage({super.key});
 
@@ -147,6 +152,7 @@ class MenuPage extends StatelessWidget {
   }
 }
 
+// Componente que representa los módulos y permite gestionar sus registros.
 class ModuloPage extends StatefulWidget {
   final String titulo;
   final String campo;
@@ -157,9 +163,11 @@ class ModuloPage extends StatefulWidget {
   State<ModuloPage> createState() => _ModuloPageState();
 }
 
+// Administra el estado del módulo y conserva temporalmente los registros agregados.
 class _ModuloPageState extends State<ModuloPage> {
   final List<String> registros = [];
 
+  // Muestra el formulario y valida la información antes de guardarla en la lista.
   void agregarRegistro() {
     final formularioKey = GlobalKey<FormState>();
 
@@ -250,6 +258,7 @@ class _ModuloPageState extends State<ModuloPage> {
   }
 
   @override
+  // Construye la pantalla del módulo y muestra los registros disponibles.
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(title: Text(widget.titulo), centerTitle: true),
